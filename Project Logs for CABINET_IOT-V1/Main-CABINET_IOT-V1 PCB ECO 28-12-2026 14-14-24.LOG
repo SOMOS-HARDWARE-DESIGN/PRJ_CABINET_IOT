@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=WATER SENS Pin=J503-2
+Removed Pin From Net: NetName=MQ-7_ CO SENSOR Pin=J504-2
+Added Pin To Net: NetName=MQ-7_ CO SENSOR Pin=J503-2
+Added Pin To Net: NetName=WATER SENS Pin=J504-2

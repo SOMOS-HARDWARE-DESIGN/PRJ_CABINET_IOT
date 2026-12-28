@@ -1,0 +1,218 @@
+Removed Pin From Net: NetName=GND Pin=C6-1
+Removed Pin From Net: NetName=EMAC_REF_CLK Pin=C6-2
+Removed Pin From Net: NetName=+3V3 Pin=C208-2
+Removed Pin From Net: NetName=+3V3 Pin=C209-2
+Removed Pin From Net: NetName=+5V Pin=R505-1
+Removed Pin From Net: NetName=NetQ500_2 Pin=R505-2
+Removed Pin From Net: NetName=+3V3 Pin=R508-1
+Removed Pin From Net: NetName=+3V3 Pin=U200-6
+Removed Pin From Net: NetName=Limit_SW_1 Pin=U300-1
+Removed Pin From Net: NetName=Limit_SW_2 Pin=U300-2
+Removed Pin From Net: NetName=GND Pin=U300-3
+Removed Pin From Net: NetName=IO35_DOORSWITCH Pin=U300-4
+Removed Pin From Net: NetName=+3V3 Pin=U300-5
+Removed Pin From Net: NetName=AC_N Pin=X300-1
+Removed Pin From Net: NetName=AC_L_FAN Pin=X300-2
+Removed Pin From Net: NetName=AC_N Pin=X301-1
+Removed Pin From Net: NetName=AC_L_FAN Pin=X301-2
+Removed Member From Class: ClassName=U_000_MCU - ESP32 Member=C6
+Change Component Footprint: Designator=X100 Old Footprint=TH,Right Angle,P=7.5mm New Footprint=TH,Right Angle,P=5mm
+Change Component Footprint: Designator=X300 Old Footprint=TH,Right Angle,P=7.5mm New Footprint=TH,Right Angle,P=5mm
+Change Component Footprint: Designator=X301 Old Footprint=TH,Right Angle,P=7.5mm New Footprint=TH,Right Angle,P=5mm
+Change Component Comment : Designator=L100 Old Comment=15uH New Comment=SLO0630H150MTT
+Change Component Designator: OldDesignator=R508 NewDesignator=R505
+Change component parameters: Designator = "FD1" ("FD1"); Footprint = "FIDUCIAL"; UniqueID = "\QXOVWGCF" ("\QXOVWGCF")
+Change component parameters (AddParameter): Name = "AWG"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LifeCycle"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Populated"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "(17,5)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "FD2" ("FD2"); Footprint = "FIDUCIAL"; UniqueID = "\RRUVEWFW" ("\RRUVEWFW")
+Change component parameters (AddParameter): Name = "AWG"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LifeCycle"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Populated"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "(140,96)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "L100" ("L100"); Footprint = "SRN5020TA"; UniqueID = "\BCERDRCX\NCFYPFTX" ("\BCERDRCX\NCFYPFTX")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C182182.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Sunltech"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "SLO0630H150MTT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nominal Current"; Value = "5A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Suppliert Part Number 1"; Value = "C182182"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "15uH"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X100" ("X100"); Footprint = "TH,Right Angle,P=7.5mm"; UniqueID = "\BCERDRCX\ACEHJYJO" ("\BCERDRCX\ACEHJYJO")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C441225.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Cixi Kefa Elec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part number"; Value = "KF2EDGRC-5.0-2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "C441225"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "X300" ("X300"); Footprint = "TH,Right Angle,P=7.5mm"; UniqueID = "\ASQUVQLD\SHWKMPSV" ("\ASQUVQLD\SHWKMPSV")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C441225.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Cixi Kefa Elec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part number"; Value = "KF2EDGRC-5.0-2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "C441225"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "X301" ("X301"); Footprint = "TH,Right Angle,P=7.5mm"; UniqueID = "\ASQUVQLD\IAIPAZGL" ("\ASQUVQLD\IAIPAZGL")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C441225.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Cixi Kefa Elec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part number"; Value = "KF2EDGRC-5.0-2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "C441225"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D102(LED_0402_GREEN)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C160479.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = "C160479"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LifeCycle"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Populated"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C160479"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "GRN"; VariantName = "[No Variations]"
+Added Component: Designator=D103(LED_0402_GREEN)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C160479.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = "C160479"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LifeCycle"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Populated"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C160479"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "GRN"; VariantName = "[No Variations]"
+Added Component: Designator=R103(RESC1005X03N[0402])
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LifeCycle"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Populated"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "311-5.10KLRCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.1K"; VariantName = "[No Variations]"
+Added Component: Designator=R104(RESC1005X03N[0402])
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LifeCycle"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Populated"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "13-RC0402FR-13470RLCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R"; VariantName = "[No Variations]"
+Added Component: Designator=R508(RESC1608X05N[0603])
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LifeCycle"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf1Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manuf2Partnumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Populated"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ROHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Added Component: Designator=U301(SOT65P210X110-5N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/28540/1772545-28540798.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/28540/1772545-28540798.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864342.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864342.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864341.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864341.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864343.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/1864/sn74lvc1g08-1864343.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/14290/sn74lvc1g08-14290717.pdf?src-supplier=Avnet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/14290/sn74lvc1g08-14290717.pdf?src-supplier=Avnet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "SN74LVC1G08DCKR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schmitt Trigger Input"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "74LVC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "C7832"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12V Pin=D102-A
+Added Pin To Net: NetName=+3V3 Pin=D103-A
+Added Pin To Net: NetName=GND Pin=R103-2
+Added Pin To Net: NetName=GND Pin=R104-2
+Added Pin To Net: NetName=+5V Pin=R505-1
+Added Pin To Net: NetName=NetQ500_2 Pin=R508-1
+Added Pin To Net: NetName=+3V3 Pin=R508-2
+Added Pin To Net: NetName=Limit_SW_1 Pin=U301-1
+Added Pin To Net: NetName=Limit_SW_2 Pin=U301-2
+Added Pin To Net: NetName=GND Pin=U301-3
+Added Pin To Net: NetName=IO35_DOORSWITCH Pin=U301-4
+Added Pin To Net: NetName=+3V3 Pin=U301-5
+Added Pin To Net: NetName=AC_L_FAN Pin=X300-1
+Added Pin To Net: NetName=AC_N Pin=X300-2
+Added Pin To Net: NetName=AC_L_FAN Pin=X301-1
+Added Pin To Net: NetName=AC_N Pin=X301-2
+Added Pin To Net: NetName=NetC208_2 Pin=C208-2
+Added Pin To Net: NetName=NetC208_2 Pin=C209-2
+Added Pin To Net: NetName=NetC208_2 Pin=U200-6
+Added Net: Name=NetC208_2
+Added Pin To Net: NetName=NetD102_K Pin=D102-K
+Added Pin To Net: NetName=NetD102_K Pin=R103-1
+Added Net: Name=NetD102_K
+Added Pin To Net: NetName=NetD103_K Pin=D103-K
+Added Pin To Net: NetName=NetD103_K Pin=R104-1
+Added Net: Name=NetD103_K
+Added Member To Class: ClassName=U_100_Power Supply Member=Component D102 GRN
+Added Member To Class: ClassName=U_100_Power Supply Member=Component D103 GRN
+Added Member To Class: ClassName=U_100_Power Supply Member=Component R103 5.1K
+Added Member To Class: ClassName=U_100_Power Supply Member=Component R104 470R
+Added Member To Class: ClassName=U_300_Control Member=Component U301 SN74LVC1G08DCKR

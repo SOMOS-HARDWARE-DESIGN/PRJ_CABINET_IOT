@@ -1,0 +1,4 @@
+Removed Member From Class: ClassName=U_300_Control Member=U301
+Change Component Designator: OldDesignator=U301 NewDesignator=U300
+Added Member To Class: ClassName=U_500_External Member=Component R505 0R
+Added Member To Class: ClassName=U_500_External Member=Component R508 0R

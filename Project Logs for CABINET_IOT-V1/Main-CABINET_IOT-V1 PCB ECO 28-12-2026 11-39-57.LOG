@@ -1,0 +1,10 @@
+Change Component Comment : Designator=J503 Old Comment=WS New Comment=MQ-7
+Added Component: Designator=J?(JST_B4B-XH-A(LF)(SN))
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/product-detail/C5368777.html?s_z=n_q_t_XH-2.54&spm=wm.fly.bg.12.xh___wm.ssy.tc.0.tz&lcsc_vid=QFRbUFQDEQVbVQVWRFIPUAcAElJYA1UEFFdeUwUEFgMxVlNfT1VZUlFVQ1dWUTsOAxUeFF5JWBYZEEoKFBINSQcJGk4NBhADEA4cHktRTlNADxALGw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "SHOU HAN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "2.54mm-4P ZZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C5368777"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=U_500_External Member=Component J? 2.54mm-4P ZZ
